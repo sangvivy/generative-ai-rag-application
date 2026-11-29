@@ -1,0 +1,14 @@
+[
+    {
+        "page": 1,
+        "content": "Supervised learning uses labeled data."
+    },
+    {
+        "page": 2,
+        "content": "Unsupervised learning discovers patterns."
+    },
+    {
+        "page": 3,
+        "content": "Neural networks are machine learning models."
+    }
+]

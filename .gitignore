@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# RAG project files
+
+# Original copyrighted textbook
+data/documents/*.pdf
+
+# Generated FAISS vector store
+vector_store/*.index
+vector_store/chunk_metadata.json
+
+# Model and cache files
+models/
+.cache/
+
+# Python cache files
+__pycache__/
+*.py[cod]
